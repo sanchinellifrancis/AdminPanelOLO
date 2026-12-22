@@ -1,0 +1,46 @@
+
+/* OLO v030: formularios de niveles y premios coherentes y adaptables */
+.olo-module{padding:clamp(20px,3vw,36px)!important;min-width:0;overflow:hidden}
+.olo-module-heading{margin-bottom:28px}.olo-module-heading h2{margin:0 0 8px}.olo-module-heading p{margin:0;color:var(--olo-muted,#a9c1da);line-height:1.6}
+.olo-module h3{margin:28px 0 18px}
+.olo-module .olo-control,.olo-module .olo-reward-grid label{display:flex;flex-direction:column;gap:9px;min-width:0;font-weight:600;color:var(--olo-text,#e8f3ff)}
+.olo-module .olo-scope{max-width:360px;margin:0 0 26px}
+.olo-module .olo-reward-form{padding:clamp(18px,2.5vw,32px);border:1px solid var(--olo-border,#365979);border-radius:18px;display:flex;flex-direction:column;gap:22px;background:rgba(6,26,48,.24)}
+.olo-module .olo-reward-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;width:100%}
+.olo-module .olo-reward-grid label{display:flex;flex-direction:column;gap:9px;min-width:0}
+.olo-module .olo-reward-grid input,.olo-module .olo-reward-grid select,.olo-module .olo-scope select{appearance:none;width:100%;min-width:0;min-height:52px;border-radius:12px;border:1px solid var(--olo-border,#456987);background-color:var(--olo-surface,#203f61);color:var(--olo-text,#fff);padding:12px 42px 12px 16px;font:inherit;box-sizing:border-box;outline-offset:3px}
+.olo-module .olo-reward-grid select,.olo-module .olo-scope select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b5d6ee' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;cursor:pointer}
+.olo-module .olo-reward-grid input:focus,.olo-module select:focus{border-color:var(--olo-primary,#55c5dc);box-shadow:0 0 0 3px rgba(79,192,219,.18)}
+.olo-module .olo-reward-grid option,.olo-module .olo-scope option{background:#193b5e;color:#fff}
+.olo-module .olo-check{display:flex;align-items:center;gap:12px}.olo-module .olo-check input{width:20px;height:20px;accent-color:var(--olo-primary,#55c5dc)}
+.olo-module .olo-hint{margin:0;color:var(--olo-muted,#aac4d8);font-size:.95rem}
+.olo-module .olo-reward-form>button{align-self:flex-start;min-height:48px}
+@media(max-width:760px){.olo-module .olo-reward-grid{grid-template-columns:minmax(0,1fr)}.olo-module .olo-reward-form>button{width:100%;justify-content:center}}
+
+/* Clasificación por ritmo: visible antes de los ajustes visuales del nivel. */
+.olo-pace-criteria{border:1px solid #42cdd0;border-radius:16px;padding:18px 20px;margin:20px 0 24px;background:rgba(8,43,67,.5);min-width:0}
+.olo-pace-criteria legend{font-weight:700;color:#dffaff;padding:0 8px;font-size:1.1rem}
+.olo-pace-criteria p{color:#b7d0e0;line-height:1.5;margin:4px 0 16px}
+.olo-pace-criteria-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.olo-pace-criteria-grid label{display:flex;flex-direction:column;gap:10px;font-weight:600;color:#e3efff}
+.olo-pace-criteria-grid input{width:100%;box-sizing:border-box}
+@media(max-width:650px){.olo-pace-criteria-grid{grid-template-columns:1fr}}
+
+/* Acciones de niveles: separadas del formulario y con salida explícita de edición. */
+.olo-module .olo-level-actions{display:flex;flex-direction:column;align-items:flex-start;gap:22px;margin-top:30px;padding-top:24px;border-top:1px solid var(--olo-border,#365979)}
+.olo-module .olo-level-active{display:inline-flex;align-items:center;gap:12px;margin:0;min-height:32px}
+.olo-module .olo-level-active input{width:21px;height:21px;accent-color:var(--olo-primary,#55c5dc)}
+.olo-module .olo-level-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.olo-module .olo-level-buttons button{min-height:48px;padding:10px 24px}
+@media(max-width:650px){.olo-module .olo-level-buttons{width:100%}.olo-module .olo-level-buttons button{flex:1;min-width:125px}}
+
+.olo-module .olo-record-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;padding:16px 10px;border-bottom:1px solid var(--olo-border,#365979)}
+.olo-module .olo-record-info{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0;overflow-wrap:anywhere}
+.olo-module .olo-record-info small{color:var(--olo-muted,#b6cde0)}
+.olo-module .olo-record-row>button{justify-self:end;width:auto;min-width:0;white-space:nowrap;margin:0}
+.olo-record-color{display:inline-block;width:20px;height:20px;border-radius:50%;vertical-align:middle;margin-right:10px}
+.olo-record-status{font-size:.8rem;padding:3px 9px;border-radius:12px;background:#304c65;color:#dce9f5}
+.olo-record-status.active{background:#164d43;color:#a7f3d0}
+@media(max-width:480px){.olo-module .olo-record-row{gap:8px;padding:12px 0}.olo-module .olo-record-row>button{padding:9px 12px}}
+
+.olo-form-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:12px 0;}

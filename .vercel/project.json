@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_h55wc9ea9SQ6Gb71P1KbvwPlTvw8",
+  "orgId": "team_UH1kBeBcbXEnx7C6yWxzXSQE",
+  "projectName": "olo-admin",
+  "settings": {
+    "createdAt": 1795104700082,
+    "framework": "vite",
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "26.x"
+  }
+}

@@ -1,0 +1,19 @@
+.crud{display:flex;flex-direction:column;gap:18px}.crud-top,.crud-buttons{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.crud-buttons{justify-content:flex-start}.crud-form{padding:22px;border:1px solid #385170;border-radius:14px;display:flex;flex-direction:column;gap:18px}.crud-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.crud-fields label{display:flex;flex-direction:column;gap:7px}.crud-fields input,.crud-fields select,.crud-fields textarea,.crud-search input{width:100%;min-height:42px;border:1px solid #56708c;border-radius:8px;padding:9px;background:#142b48;color:#fff}.crud-fields input[type=checkbox]{width:22px;min-height:22px}.crud-search input{max-width:360px}.crud table td{max-width:300px;overflow-wrap:anywhere}.crud button{display:inline-flex;gap:6px;align-items:center}
+
+/* Catalog pages: consistent card inset and responsive spacing. */
+section.panel.crud{padding:24px;gap:16px;min-width:0}
+.crud .crud-top{align-items:center;gap:16px}
+.crud .crud-top h2{font-size:21px;line-height:1.25;margin:7px 0 0}
+.crud .crud-top .eyebrow{display:block}
+.crud > p{margin:0;color:#bed2e4;line-height:1.55;font-size:14px}
+.crud .crud-search{width:100%;min-width:0}
+.crud .crud-search input{display:block;max-width:none;width:100%;min-height:46px;padding:11px 14px}
+.crud .crud-buttons{justify-content:flex-end;gap:10px}
+.crud .crud-form{min-width:0}
+.crud .crud-form .crud-buttons{justify-content:flex-start}
+.crud .table-scroll{max-width:100%}
+.crud .alert{margin:0}
+@media(max-width:760px){section.panel.crud{padding:18px;gap:14px}.crud .crud-top{align-items:flex-start}.crud .crud-buttons{justify-content:flex-start;width:100%}.crud .crud-top h2{font-size:19px}.crud .crud-form{padding:16px}.crud .crud-fields{grid-template-columns:minmax(0,1fr)}}
+
+.crud-logo{display:block;width:58px;height:58px;object-fit:contain;background:#102c49;border:1px solid #456783;border-radius:10px;padding:5px}
+.crud .table-scroll{overflow-x:auto}

@@ -1,0 +1,1 @@
+export type Page='settings'|'companies'|'profile'|'dashboard'|'administrators'|'runners'|'routes'|'clubs'|'challenges'|'run-history'|'cities'|'achievements'|'levels'|'rewards'|'merchant-access'|'registration-plans'|'zones'|'sponsors';

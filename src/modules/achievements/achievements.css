@@ -1,0 +1,49 @@
+.achievements-page{display:grid;gap:20px}.badges-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.badges-toolbar p{color:#a8bfd7}.badge-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}.badge-card{background:#18395b;border:1px solid #315675;border-radius:16px;color:#eaf4ff;padding:18px;display:flex;align-items:center;flex-direction:column;gap:9px;cursor:pointer;text-align:center;min-height:190px}.badge-card.selected{outline:2px solid #64cedd}.badge-card small{color:#aec4d9}.badge-card span{font-size:12px;color:#65d4bf}.badge-visual{height:70px;width:70px;display:grid;place-items:center;color:#6bd3df}.badge-visual img{width:100%;height:100%;object-fit:contain}.badge-editor{padding:24px}.badge-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.badge-form label{display:grid;gap:7px;color:#cbdced}.badge-form input,.badge-form select,.badge-form textarea{width:100%;padding:12px;border-radius:10px;background:#1d4163;color:#fff;border:1px solid #3c6586;font:inherit}.badge-form label:nth-child(3){grid-column:1/-1}.badge-check{display:flex!important;align-items:center}.badge-check input{width:auto}.badge-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.badge-image-upload{border-top:1px solid #315675;margin-top:22px;padding-top:18px;display:flex;gap:15px;align-items:center;flex-wrap:wrap}.badge-image-upload img{width:80px;height:80px;object-fit:contain}.badge-file{display:inline-flex;align-items:center;gap:8px;cursor:pointer;color:#76d5e2}.badge-file input{max-width:220px}@media(max-width:650px){.badge-form{grid-template-columns:1fr}.badge-form label:nth-child(3){grid-column:auto}.badge-editor{padding:14px}}
+.badge-tabs{display:flex;gap:10px;flex-wrap:wrap}.badge-rules{grid-column:1/-1;display:grid;gap:12px;padding:16px;border:1px solid #315675;border-radius:12px}.badge-rule{display:grid;grid-template-columns:minmax(140px,2fr) 90px minmax(100px,1fr) auto;gap:10px;align-items:center}.badge-rule select,.badge-rule input{min-width:0}.badge-rules>button{justify-self:start}@media(max-width:720px){.badge-rule{grid-template-columns:1fr 1fr}.badge-rule select:first-child{grid-column:1/-1}}
+
+.badge-image-field{display:flex;flex-direction:column;gap:10px;color:#cbdced;min-width:0}.badge-image-preview{height:135px;max-width:240px;border:1px dashed #5484a5;border-radius:14px;background:#102c49;display:grid;place-items:center;color:#72cddd;overflow:hidden}.badge-image-preview img{width:100%;height:100%;object-fit:contain}.badge-file-picker{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;width:max-content;max-width:100%;padding:11px 16px;border-radius:10px;background:#275a78;color:#fff!important;cursor:pointer}.badge-file-picker input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.badge-image-field small{font-size:12px;color:#adc8db}.badge-card .badge-visual img{border-radius:8px}
+
+/* Premios gestionados directamente desde la edición de cada insignia */
+.badge-rewards-panel{margin-top:24px;padding:20px;border:1px solid rgba(132,183,211,.28);border-radius:16px;background:rgba(12,38,67,.28);min-width:0}
+.badge-rewards-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.badge-rewards-head h3{display:flex;align-items:center;gap:10px;margin:0 0 8px}
+.badge-rewards-head p,.badge-rewards-hint{color:#b6cde0;margin:6px 0 14px}
+.badge-rewards-scope{display:block;margin:14px 0;max-width:460px}
+.badge-rewards-scope select{display:block;width:100%;margin-top:7px}
+.badge-rewards-list{display:grid;gap:10px;margin:14px 0}
+.badge-reward-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px;border:1px solid rgba(132,183,211,.2);border-radius:10px;min-width:0}
+.badge-reward-item>div{display:grid;gap:5px;min-width:0;overflow-wrap:anywhere}
+.badge-reward-item small{color:#b6cde0}
+.badge-rewards-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.badge-rewards-form h4,.badge-rewards-form .badge-actions{grid-column:1/-1}
+.badge-rewards-form label{display:flex;flex-direction:column;gap:7px;min-width:0}
+.badge-rewards-form input,.badge-rewards-form select,.badge-rewards-form textarea{width:100%;max-width:100%;box-sizing:border-box}
+.badge-rewards-form .badge-check{flex-direction:row;align-items:center}
+.badge-rewards-form .badge-check input{width:auto}
+@media(max-width:700px){.badge-rewards-form{grid-template-columns:1fr}.badge-rewards-panel{padding:12px}}
+
+/* OLO v034: controles uniformes para premios dentro de insignias. */
+.badge-rewards-panel{padding:clamp(16px,2.4vw,30px);overflow:visible}
+.badge-rewards-head{margin-bottom:22px}
+.badge-rewards-scope{display:grid;gap:9px;margin:20px 0 26px;max-width:540px;color:#d9e8f6;font-weight:500}
+.badge-rewards-list{margin:20px 0 28px}
+.badge-rewards-form{column-gap:20px;row-gap:22px;margin-top:26px;align-items:start}
+.badge-rewards-form h4{font-size:1.1rem;margin:0 0 2px;color:#f0f7ff}
+.badge-rewards-form label{display:flex;flex-direction:column;gap:9px;color:#d9e8f6;font-weight:500;line-height:1.4}
+.badge-rewards-form input:not([type=checkbox]),
+.badge-rewards-form textarea{appearance:none;display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box;min-height:52px;padding:13px 15px;background:#1d4163!important;color:#eef7ff!important;border:1px solid #436b8c!important;border-radius:12px!important;font:inherit;line-height:1.4;box-shadow:none;outline:none;color-scheme:dark;transition:border-color .15s,box-shadow .15s}
+.badge-rewards-form textarea{min-height:100px;resize:vertical}
+.badge-rewards-form input:not([type=checkbox])::placeholder,
+.badge-rewards-form textarea::placeholder{color:#a9c0d4;opacity:1}
+.badge-rewards-form input:not([type=checkbox]):focus-visible,
+.badge-rewards-form textarea:focus-visible{border-color:#5ac8df!important;box-shadow:0 0 0 3px rgba(90,200,223,.2);outline:none}
+.badge-rewards-form input[type=datetime-local]::-webkit-calendar-picker-indicator{cursor:pointer;filter:invert(1);opacity:.85}
+.badge-rewards-form .badge-check{display:flex;flex-direction:row;align-items:center;gap:11px;grid-column:1/-1;margin:2px 0}
+.badge-rewards-form .badge-check input[type=checkbox]{width:19px;height:19px;accent-color:#59c5d9;flex:none}
+.badge-rewards-form .badge-actions{margin-top:2px;gap:12px}
+@media(max-width:700px){.badge-rewards-form{grid-template-columns:minmax(0,1fr);row-gap:17px}.badge-rewards-panel{padding:16px}}
+
+/* Keep the action next to its reward, including on narrow screens. */
+.badge-reward-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.badge-reward-item>button{justify-self:end;white-space:nowrap;flex-shrink:0}
+@media(max-width:480px){.badge-reward-item{grid-template-columns:minmax(0,1fr) auto;gap:8px}.badge-reward-item>button{padding:9px 12px}}

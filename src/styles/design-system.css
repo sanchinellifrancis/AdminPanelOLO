@@ -1,0 +1,101 @@
+/* OLO Admin design system: all authenticated modules and login. */
+:root {
+  --ui-bg: #1d4163;
+  --ui-border: #436b8c;
+  --ui-ink: #eef7ff;
+  --ui-muted: #adc4d8;
+  --ui-accent: #59c8de;
+  --ui-radius: 12px;
+  --ui-control-height: 48px;
+  color-scheme: dark;
+}
+
+/* A single form-control baseline, independent of the page's original CSS. */
+body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="color"]):not([type="range"]):not([type="file"]), textarea, select:not(.olo-select-native)) {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--ui-control-height);
+  padding: 11px 14px;
+  border: 1px solid var(--ui-border);
+  border-radius: var(--ui-radius);
+  background: var(--ui-bg);
+  color: var(--ui-ink);
+  font: inherit;
+  line-height: 1.4;
+  box-shadow: none;
+  outline: none;
+  color-scheme: dark;
+  transition: border-color .16s ease, box-shadow .16s ease, background .16s ease;
+}
+body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="color"]):not([type="range"]):not([type="file"]), textarea, select:not(.olo-select-native)):focus-visible {
+  border-color: var(--ui-accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ui-accent) 24%, transparent);
+}
+body :is(input,textarea)::placeholder { color: var(--ui-muted); opacity: 1; }
+body :is(input,textarea,select):disabled { opacity: .6; cursor: not-allowed; }
+body input[readonly] { opacity: .78; }
+body textarea { resize: vertical; min-height: 104px; }
+body input[type="date"], body input[type="datetime-local"], body input[type="time"] { color-scheme: dark; }
+body :is(input[type="date"],input[type="datetime-local"],input[type="time"])::-webkit-calendar-picker-indicator { filter: invert(1); opacity: .85; cursor: pointer; }
+body input[type="file"] { max-width: 100%; color: var(--ui-ink); font: inherit; }
+body input[type="file"]::file-selector-button { border: 1px solid var(--ui-border); border-radius: 9px; padding: 10px 12px; margin-right: 12px; background: #275a78; color: #fff; cursor: pointer; }
+body input[type="checkbox"], body input[type="radio"] { accent-color: var(--ui-accent); width: 18px; height: 18px; flex: 0 0 auto; cursor: pointer; }
+body input[type="color"] { width: 46px; height: 44px; padding: 3px; border: 1px solid var(--ui-border); border-radius: 10px; background: var(--ui-bg); cursor: pointer; }
+body select:not(.olo-select-native) { appearance: none; padding-right: 42px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23c0d9e8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; }
+body select option { background: #17395e; color: #eef7ff; }
+
+/* Layout: avoid horizontal clipping, cramped fields, and broken mobile forms. */
+body :is(.content,.panel,.badge-editor,.badge-rewards-panel,.olo-module,.crud,.crud-form,.branding-editor,.profile-panel,.admin-create-form,.company-form) { min-width: 0; }
+body :is(.badge-form,.badge-rewards-form,.olo-reward-grid,.crud-fields,.admin-create-grid,.branding-grid) > * { min-width: 0; }
+body :is(.badge-form,.badge-rewards-form,.olo-reward-grid,.crud-fields,.admin-create-grid,.company-form,.profile-panel form) label { min-width: 0; line-height: 1.45; }
+body :is(.badge-form,.badge-rewards-form,.olo-reward-grid,.crud-fields,.admin-create-grid,.company-form,.profile-panel form) label > :is(input,textarea,select,.olo-select) { margin-top: 7px; }
+body :is(.badge-rewards-form,.olo-reward-grid,.badge-form,.crud-fields,.admin-create-grid) { column-gap: clamp(16px, 2vw, 26px); row-gap: 20px; }
+body :is(.badge-rewards-form,.olo-reward-grid,.badge-form,.crud-fields,.admin-create-grid) input:not([type="checkbox"]):not([type="radio"]):not([type="color"]):not([type="file"]),
+body :is(.badge-rewards-form,.olo-reward-grid,.badge-form,.crud-fields,.admin-create-grid) textarea { width: 100%; }
+body .company-picker { gap: 12px; }
+body .company-picker label { white-space: nowrap; }
+body .company-picker .olo-select { min-width: min(230px, 100%); }
+body .olo-select-trigger { min-height: var(--ui-control-height) !important; border-radius: var(--ui-radius) !important; }
+body .olo-select-options { max-height: min(280px, 50vh); }
+body .search { background: var(--ui-bg); border-color: var(--ui-border); border-radius: var(--ui-radius); }
+body .search input { min-height: 40px; padding: 8px 0; border: 0; background: transparent; box-shadow: none; }
+body :is(.primary,.outline,.small-action,.nav-item) { transition: background .16s, border-color .16s, box-shadow .16s; }
+body :is(button,a,input,textarea,select):focus-visible { outline: 2px solid var(--ui-accent); outline-offset: 2px; }
+body :is(.primary,.outline):focus-visible { box-shadow: 0 0 0 3px color-mix(in srgb, var(--ui-accent) 20%, transparent); }
+body .badge-check { display: flex; align-items: center; gap: 10px; }
+body .badge-check input[type="checkbox"] { width: 18px; min-height: 18px; }
+body .badge-rewards-form h4 { margin: 0 0 4px; }
+body .badge-rewards-form .badge-actions { margin-top: 6px; }
+
+/* Company branding remains authoritative in company mode. Login stays OLO. */
+body .company-themed {
+  --ui-bg: var(--olo-surface-strong, #1d4163);
+  --ui-border: var(--olo-border, #436b8c);
+  --ui-ink: var(--olo-text, #eef7ff);
+  --ui-muted: var(--olo-muted, #adc4d8);
+  --ui-accent: var(--olo-secondary, #59c8de);
+}
+body .company-themed :is(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="color"]):not([type="range"]):not([type="file"]),textarea,select:not(.olo-select-native)) { background-color: var(--ui-bg); border-color: var(--ui-border); color: var(--ui-ink); }
+body .company-themed .olo-select-trigger { background: var(--ui-bg) !important; border-color: var(--ui-border) !important; color: var(--ui-ink) !important; }
+body .company-themed .olo-select-options { background: var(--olo-surface, #17395e); border-color: var(--ui-border); }
+body .company-themed .olo-select-option { color: var(--ui-ink) !important; }
+body .company-themed .olo-select-option:hover,body .company-themed .olo-select-option.active { background: var(--olo-surface-strong, #254e72) !important; }
+
+@media (max-width: 760px) {
+  body .content { padding: 22px 16px; }
+  body .badge-rewards-panel, body .olo-module, body .badge-editor, body .branding-editor { padding: 18px !important; }
+  body .badge-rewards-form,body .badge-form,body .olo-reward-grid,body .admin-create-grid,body .branding-grid { grid-template-columns: minmax(0,1fr); }
+  body .company-picker { width: 100%; margin-right: 0; }
+  body .company-picker .olo-select { min-width: 0; width: 100%; max-width: 100%; }
+  body .badge-rule { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  body .badge-rule > :first-child { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body :is(input,textarea,select,button) { transition: none !important; }
+}
+/* Search fields remain integrated into their search container. */
+body .search input:not([type="checkbox"]) { background: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; min-height: 40px; }
+/* Preserve visually hidden native inputs in the custom dropdown and upload button. */
+body .olo-select-native { position: absolute !important; width: 1px !important; height: 1px !important; min-height: 0 !important; opacity: 0 !important; pointer-events: none !important; }
+body .badge-file-picker input[type="file"] { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
